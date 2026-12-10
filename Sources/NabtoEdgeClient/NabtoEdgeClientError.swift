@@ -155,6 +155,16 @@ public indirect enum NabtoEdgeClientError: Error, Equatable {
     case PORT_IN_USE
 
     /**
+     * The TLS certificate of the basestation could not be verified.
+     */
+    case CERTIFICATE_VERIFICATION_FAILED
+
+    /**
+     * A CoAP response payload is larger than 1 MiB.
+     */
+    case RESPONSE_TOO_LARGE
+
+    /**
      * Something unspecified failed.
      */
     case FAILED

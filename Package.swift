@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "NabtoEdgeClient",
     defaultLocalization: "en",
-    platforms: [.macOS(.v10_15), .iOS(.v13)],
+    platforms: [.macOS(.v11), .iOS(.v15)],
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(
@@ -21,8 +21,8 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "NabtoEdgeClientApi",
-            url: "https://raw.githubusercontent.com/nabto/nabto-client-sdk-releases/v5.15.5/lib/ios-xcframework/NabtoEdgeClientApi.xcframework.zip",
-            checksum: "2276fef0535beb0045f4f18fa398d477416e9fd791b051a7344fc0b01f6dcac0"),
+            url: "https://raw.githubusercontent.com/nabto/nabto-client-sdk-releases/v5.16.1/lib/ios-xcframework/NabtoEdgeClientApi.xcframework.zip",
+            checksum: "4f0347cbeac2898d68dcf8b03be3172aa62804a55e3e0f4b9734b140b2ebae1e"),
         .target(
             name: "NabtoEdgeClient",
             dependencies: ["NabtoEdgeClientApi", "CBORCoding"]),
