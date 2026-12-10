@@ -1,5 +1,18 @@
 # Changelog
 
+## [5.0.0] - 2026-12-10
+
+### Changed
+
+* Update underlying Nabto Edge Client SDK to 5.16.1.
+* The minimum supported OS versions are now iOS 15 and macOS 11 (previously iOS 13 and macOS 10.15), as required by Nabto Edge Client SDK 5.16.
+* Connection options are validated by the SDK before they are applied: `updateOptions(json:)` now throws `INVALID_ARGUMENT` if an option is invalid, e.g. a `PrivateKey` which is not a valid PEM encoded private key.
+
+### Added
+
+* `NabtoEdgeClientError.CERTIFICATE_VERIFICATION_FAILED`, returned if the TLS certificate of the basestation could not be verified.
+* `NabtoEdgeClientError.RESPONSE_TOO_LARGE`, returned if a CoAP response payload is larger than 1 MiB.
+
 ## [4.0.2] - 2026-10-26
 
 ### Changed

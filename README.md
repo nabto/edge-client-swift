@@ -2,7 +2,7 @@
 
 High-level Swift wrapper for the [Nabto Edge Client SDK](https://docs.nabto.com/developer.html). Distributed as a Swift Package; the underlying [low-level C SDK](https://docs.nabto.com/developer/api-reference/plain-c-client-sdk/intro.html) is pulled in as a binary `XCFramework` from the [nabto-client-sdk-releases](https://github.com/nabto/nabto-client-sdk-releases) repository.
 
-Supports iOS 13+ and macOS 10.15+.
+Supports iOS 15+ and macOS 11+.
 
 ## Installation
 
