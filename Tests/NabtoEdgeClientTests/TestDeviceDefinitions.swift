@@ -30,7 +30,6 @@ public struct TestDevice {
         return """
                {\n
                \"Local\": \(self.local),\n
-               \"PrivateKey\": "foo",\n
                \"ProductId\": \"\(self.productId)\",\n
                \"DeviceId\": \"\(self.deviceId)\",\n
                \"ServerUrl\": \"\(self.url)\",\n

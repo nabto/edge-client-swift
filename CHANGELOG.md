@@ -6,6 +6,7 @@
 
 * Update underlying Nabto Edge Client SDK to 5.16.1.
 * The minimum supported OS versions are now iOS 15 and macOS 11 (previously iOS 13 and macOS 10.15), as required by Nabto Edge Client SDK 5.16.
+* Connection options are validated by the SDK before they are applied: `updateOptions(json:)` now throws `INVALID_ARGUMENT` for an invalid value such as a `PrivateKey` that is not a PEM encoded private key, instead of ignoring it.
 
 ### Added
 
